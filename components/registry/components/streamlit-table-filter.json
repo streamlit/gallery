@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "title": "Streamlit Table Filter",
+  "author": {
+    "github": "Tyainss"
+  },
+  "links": {
+    "github": "https://github.com/Tyainss/streamlit-table-filter",
+    "pypi": "streamlit-table-filter",
+    "demo": "https://st-table-filter-demo.streamlit.app/",
+    "docs": "https://github.com/Tyainss/streamlit-table-filter#readme"
+  },
+  "media": {
+    "image": "https://raw.githubusercontent.com/Tyainss/streamlit-table-filter/main/docs/demo.gif"
+  },
+  "install": {
+    "pip": "pip install streamlit-table-filter"
+  },
+  "governance": {
+    "enabled": true,
+    "notes": null
+  },
+  "categories": ["Widgets", "Dataframes"]
+}
