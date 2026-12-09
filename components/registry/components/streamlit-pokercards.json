@@ -2,8 +2,7 @@
   "schemaVersion": 1,
   "title": "Streamlit Pokercards",
   "author": {
-    "github": "cwilharm",
-    "displayName": null
+    "github": "cwilharm"
   },
   "links": {
     "github": "https://github.com/cwilharm/streamlit-pokercards",
