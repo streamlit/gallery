@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "title": "Streamlit Linked Sliders",
+  "author": {
+    "github": "sslp23"
+  },
+  "links": {
+    "github": "https://github.com/sslp23/streamlit-linked-sliders",
+    "pypi": "streamlit-linked-sliders",
+    "demo": "https://linked-sliders.streamlit.app/",
+    "docs": null
+  },
+  "media": {
+    "image": null
+  },
+  "install": {
+    "pip": "pip install streamlit-linked-sliders"
+  },
+  "governance": {
+    "enabled": true,
+    "notes": null
+  },
+  "categories": ["Widgets"]
+}
