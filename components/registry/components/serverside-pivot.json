@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "title": "Server-Side Pivot",
+  "author": {
+    "github": "Ramzy22"
+  },
+  "links": {
+    "github": "https://github.com/Ramzy22/serverside_pivot",
+    "pypi": "serverside-pivot",
+    "demo": "https://serverside-pivot.streamlit.app",
+    "docs": "https://github.com/Ramzy22/serverside_pivot#quickstart"
+  },
+  "media": {
+    "image": "https://raw.githubusercontent.com/Ramzy22/serverside_pivot/master/docs/assets/streamlit_preview.png"
+  },
+  "install": {
+    "pip": "pip install \"serverside-pivot[streamlit]\""
+  },
+  "governance": {
+    "enabled": true,
+    "notes": null
+  },
+  "categories": ["Dataframes", "Charts"]
+}
