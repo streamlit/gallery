@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "title": "amCharts",
+  "author": {
+    "github": "amcharts",
+    "displayName": "amCharts"
+  },
+  "links": {
+    "github": "https://github.com/amcharts/streamlit-amcharts",
+    "pypi": "streamlit-amcharts",
+    "demo": "https://amcharts.streamlit.app/",
+    "docs": "https://docs.amcharts.com/v5/getting-started/integrations/streamlit/"
+  },
+  "media": {
+    "image": "https://raw.githubusercontent.com/amcharts/streamlit-amcharts/main/gallery/world-map.png"
+  },
+  "install": {
+    "pip": "pip install streamlit-amcharts"
+  },
+  "governance": {
+    "enabled": true,
+    "notes": null
+  },
+  "categories": ["Charts", "Maps"]
+}
