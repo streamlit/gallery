@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "title": "Background Job Status",
+  "author": {
+    "github": "primitivesystemsdev",
+    "displayName": "Primitive Systems"
+  },
+  "links": {
+    "github": "https://github.com/primitivesystemsdev/streamlit-worker-receipt",
+    "pypi": null,
+    "demo": null,
+    "docs": "https://github.com/primitivesystemsdev/streamlit-worker-receipt#use-it-in-your-app"
+  },
+  "media": {
+    "image": null
+  },
+  "install": {
+    "pip": null
+  },
+  "governance": {
+    "enabled": true,
+    "notes": null
+  },
+  "categories": ["Widgets", "Developer tools"]
+}
