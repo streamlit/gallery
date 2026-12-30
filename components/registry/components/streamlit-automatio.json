@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "title": "Automatio",
+  "author": {
+    "github": "automatio-co",
+    "displayName": "Automatio"
+  },
+  "links": {
+    "github": "https://github.com/automatio-co/streamlit-automatio",
+    "pypi": "streamlit-automatio",
+    "demo": null,
+    "docs": "https://github.com/automatio-co/streamlit-automatio#readme"
+  },
+  "media": {
+    "image": "https://raw.githubusercontent.com/automatio-co/streamlit-automatio/main/docs/task-box.png"
+  },
+  "install": {
+    "pip": "pip install streamlit-automatio"
+  },
+  "governance": {
+    "enabled": true,
+    "notes": null
+  },
+  "categories": ["LLMs", "Connections"]
+}
